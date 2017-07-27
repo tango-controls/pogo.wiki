@@ -23,3 +23,7 @@ In the next window set project root to the pogo directory and check _Search for 
 In the next window uncheck fr.esrf.tango.pogo.ui project to import:
 
 ![import3](images/import3.png)
+
+In the following windows choose JDK and set project's name. Once finished standard IDEA window appears:
+
+![import4](images/import4.png)
