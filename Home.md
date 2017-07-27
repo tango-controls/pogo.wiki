@@ -3,3 +3,8 @@ Welcome to the pogo wiki!
 # How to develop Pogo using IntelliJ IDEA
 
 > valid only for Mavenization2 branch
+
+First clone this repo: `git clone git@github.com:tango-controls/pogo.git` && `cd pogo`
+
+Checkout Mavenization2 branch: `git checkout Mavenization2`
+
