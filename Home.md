@@ -11,3 +11,7 @@ Checkout Mavenization2 branch: `git checkout Mavenization2`
 Launch IDEA and import a new project:
 
 ![import](images/import.png)
+
+In the next window choose pom.xml under fr.esrf.pogo.parent folder in the cloned directory:
+
+![import1](images/import1.png)
