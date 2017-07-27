@@ -19,3 +19,7 @@ In the next window choose __pom.xml__ under __fr.esrf.tango.pogo.parent__ folder
 In the next window set project root to the pogo directory and check _Search for projects recursively_
 
 ![import2](images/import2.png) 
+
+In the next window uncheck fr.esrf.tango.pogo.ui project to import:
+
+![import3](images/import3.png)
