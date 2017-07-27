@@ -37,3 +37,9 @@ To launch Pogo from IDEA: first -- import the project; second -- configure launc
 _Run_ -> _Edit configurations..._
 
 ![import5](images/import5.png)
+
+## Build Pogo with maven
+
+To build Pogo go to _fr.esrf.tango.pogo.parent_ folder and execute `mvn install`:
+
+![import6](images/import6.png)
