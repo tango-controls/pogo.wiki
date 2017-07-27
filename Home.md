@@ -16,7 +16,9 @@ _File_ -> _Open..._
 
 ![import1](images/import1.png)
 
-IDEA will take its time to resolve all dependencies and may ask to import a maven project.
+IDEA will take its time to resolve all dependencies and may ask to import a maven project. In the end you should see a project with 4 modules:
+
+![import4](images/import4.png)
 
 ## Build Pogo with maven
 
