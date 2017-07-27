@@ -34,4 +34,6 @@ In the following windows choose JDK and set project's name. Once finished standa
 
 To launch Pogo from IDEA: first -- import the project; second -- configure launcher:
 
+_Run_ -> _Edit configurations..._
+
 ![import5](images/import5.png)
