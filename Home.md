@@ -30,14 +30,6 @@ In the following windows choose JDK and set project's name. Once finished standa
 
 ![import4](images/import4.png)
 
-## Launch Pogo from IntelliJ IDEA
-
-To launch Pogo from IDEA: first -- import the project; second -- configure launcher:
-
-_Run_ -> _Edit configurations..._
-
-![import5](images/import5.png)
-
 ## Build Pogo with maven
 
 To build Pogo go to _fr.esrf.tango.pogo.parent_ folder and execute `mvn install`:
@@ -47,3 +39,16 @@ To build Pogo go to _fr.esrf.tango.pogo.parent_ folder and execute `mvn install`
 Maven builds and installs each module independently into the local repository (usually `$HOME/.m2/repository`). Resulting .jar files can be found in the corresponding module target folder e.g. _fr.esrf.tango.pogo/target_.
 
 .jar file Pogo-X.X.X.jar in org.tango.pogo_gui/target folder is executable.
+
+Once Pogo has been built re-import maven project:
+
+
+
+## Launch Pogo from IntelliJ IDEA
+
+To launch Pogo from IDEA: first -- import the project; second -- configure launcher:
+
+_Run_ -> _Edit configurations..._
+
+![import5](images/import5.png)
+
