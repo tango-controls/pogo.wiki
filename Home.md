@@ -42,7 +42,9 @@ Maven builds and installs each module independently into the local repository (u
 
 Once Pogo has been built re-import maven project:
 
+![import7](images/import7.png)
 
+This will force IDEA to add generated source folders (src-gen and xtend-gen) to the classpath.
 
 ## Launch Pogo from IntelliJ IDEA
 
