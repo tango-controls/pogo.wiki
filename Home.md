@@ -4,7 +4,9 @@ Welcome to the pogo wiki!
 
 > valid only for Mavenization2 branch
 
-First clone this repo: `git clone git@github.com:tango-controls/pogo.git` && `cd pogo`
+## Importing Pogo project to IntelliJ IDEA
+
+FUnnamedirst clone this repo: `git clone git@github.com:tango-controls/pogo.git` && `cd pogo`
 
 Checkout Mavenization2 branch: `git checkout Mavenization2`
 
@@ -27,3 +29,9 @@ In the next window uncheck fr.esrf.tango.pogo.ui project to import:
 In the following windows choose JDK and set project's name. Once finished standard IDEA window appears:
 
 ![import4](images/import4.png)
+
+## Launch Pogo from IntelliJ IDEA
+
+To launch Pogo from IDEA: first -- import the project; second -- configure launcher:
+
+![import5](images/import5.png)
