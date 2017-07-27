@@ -43,3 +43,7 @@ _Run_ -> _Edit configurations..._
 To build Pogo go to _fr.esrf.tango.pogo.parent_ folder and execute `mvn install`:
 
 ![import6](images/import6.png)
+
+Maven builds and installs each module independently into the local repository (usually `$HOME/.m2/repository`). Resulting .jar files can be found in the corresponding module target folder e.g. _fr.esrf.tango.pogo/target_.
+
+.jar file Pogo-X.X.X.jar in org.tango.pogo_gui/target folder is executable.
