@@ -12,6 +12,6 @@ Launch IDEA and import a new project:
 
 ![import](images/import.png)
 
-In the next window choose pom.xml under fr.esrf.pogo.parent folder in the cloned directory:
+In the next window choose pom.xml under fr.esrf.tango.pogo.parent folder in the cloned directory:
 
 ![import1](images/import1.png)
