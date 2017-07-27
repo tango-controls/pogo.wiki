@@ -15,3 +15,7 @@ Launch IDEA and import a new project:
 In the next window choose __pom.xml__ under __fr.esrf.tango.pogo.parent__ folder in the cloned directory:
 
 ![import1](images/import1.png)
+
+In the next window set project root to the pogo directory and check _Search for projects recursively_
+
+![import2](images/import2.png) 
