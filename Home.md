@@ -56,8 +56,8 @@ The following steps are required to perform a manual release:
 2. clone repository localy: `git clone . release`
 3. update-versions in release: `cd release/fr.esrf.tango.pogo.parent && mvn release:update-versions`, when prompted enter current version without -SNAPSHOT e.g. __Pogo-9.4.6-SNAPSHOT__ -> __Pogo-9.4.6__
 4. deploy Pogo: `mvn deploy`
-5. update-versions in main repository: `cd ../.. && mvn release:update-versions`, when prompted accept default value (__X.X.{X+1}-SNAPSHOT__) or set a new one e.g. __10.0.1-SNAPSHOT__
-6. commit and push repository: `git commit -m "increment version" && git push && git push --tags`, the later pushes newly created local tag
+5. update-versions in main repository: `cd ../../fr.esrf.tango.pogo.parent && mvn release:update-versions`, when prompted accept default value (__X.X.{X+1}-SNAPSHOT__) or set a new one e.g. __10.0.1-SNAPSHOT__
+6. commit and push repository: `cd .. && git add */pom.xml && git commit -m "increment version" && git push && git push --tags`, the later pushes newly created local tag
 
 __NOTE:__ all maven commands must be executed in _fr.esrf.pogo.parent_ folder
 
