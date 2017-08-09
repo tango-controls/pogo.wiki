@@ -48,12 +48,18 @@ _Run_ -> _Edit configurations..._
 
 > Disclaimer: due to known issue that Maven does not support _flat_ project structure, required by eclipse and xtex plugin. This procedure can not be fully automatized :(
 
-1. tag repo
-2. clone fresh
-3. update-versions in release
-4. deploy Pogo
-5. update-versions in local
+In general to perform a release one need to increment project version; tag repository and deploy the artifact.
 
+The following steps are required to perform a manual release:
+
+1. tag repository: `git tag Pogo-X.X.X` where X.X.X - current version without -SNAPSHOT
+2. clone repository localy: `git clone . release`
+3. update-versions in release: `cd release/fr.esrf.tango.pogo.parent && mvn release:update-versions`, when prompted enter current version without -SNAPSHOT e.g. __Pogo-9.4.6-SNAPSHOT__ -> __Pogo-9.4.6__
+4. deploy Pogo: `mvn deploy`
+5. update-versions in main repository: `cd ../.. && mvn release:update-versions`, when prompted accept default value (__X.X.{X+1}-SNAPSHOT__) or set a new one e.g. __10.0.1-SNAPSHOT__
+6. commit and push repository: `git commit -m "increment version" && git push --tags`
+
+__NOTE:__ all maven commands must be executed in _fr.esrf.pogo.parent_ folder
 
 
 
