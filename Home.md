@@ -1,6 +1,6 @@
 Welcome to the pogo wiki!
 
-# How to develop Pogo using IntelliJ IDEA
+# How to develop Pogo using IntelliJ IDEA and Maven
 
 > valid only for Mavenization2 branch
 
@@ -43,4 +43,17 @@ To launch Pogo from IDEA: first -- import the project; second -- configure launc
 _Run_ -> _Edit configurations..._
 
 ![import5](images/import5.png)
+
+## Release Pogo using maven
+
+> Disclaimer: due to known issue that Maven does not support _flat_ project structure, required by eclipse and xtex plugin. This procedure can not be fully automatized :(
+
+1. tag repo
+2. clone fresh
+3. update-versions in release
+4. deploy Pogo
+5. update-versions in local
+
+
+
 
