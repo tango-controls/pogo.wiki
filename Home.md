@@ -52,7 +52,7 @@ In general to perform a release one need to increment project version; tag repos
 
 The following steps are required to perform a manual release:
 
-1. tag repository: `git tag Pogo-X.X.X` where X.X.X - current version without -SNAPSHOT
+1. tag repository: `git tag Pogo-Release-X.X.X` where X.X.X - current version without -SNAPSHOT
 2. clone repository localy: `git clone . release`
 3. update-versions in release: `cd release/fr.esrf.tango.pogo.parent && mvn release:update-versions`, when prompted enter current version without -SNAPSHOT e.g. __Pogo-9.4.6-SNAPSHOT__ -> __Pogo-9.4.6__
 4. deploy Pogo: `mvn deploy`
