@@ -2,8 +2,6 @@ Welcome to the pogo wiki!
 
 # How to develop Pogo using IntelliJ IDEA and Maven
 
-> valid only for Mavenization2 branch
-
 ## Importing Pogo project to IntelliJ IDEA
 
 First clone this repo: `git clone git@github.com:tango-controls/pogo.git` && `cd pogo`
