@@ -2,6 +2,8 @@ Welcome to the pogo wiki!
 
 # How to develop Pogo using IntelliJ IDEA and Maven
 
+## Since Pogo-9.7.0, JAVA 11 or higher is needed to compile and execute Pogo classes.
+
 ## Importing Pogo project to IntelliJ IDEA
 
 First clone this repo: `git clone git@github.com:tango-controls/pogo.git` && `cd pogo`
